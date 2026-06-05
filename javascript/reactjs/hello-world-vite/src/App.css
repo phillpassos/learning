@@ -1,0 +1,16 @@
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.center-my-div {
+  height: 10vh;
+  width: 10vw;
+  border: 1px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

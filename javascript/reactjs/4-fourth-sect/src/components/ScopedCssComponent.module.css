@@ -1,0 +1,12 @@
+.my-title {
+  color: orange;
+  background-color: black;
+  padding: 10px;
+}
+
+/*
+This will be applied to other elements while the above with className will not
+*/
+div {
+  border: 2px solid red;
+}
