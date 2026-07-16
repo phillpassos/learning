@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Camisa",
+      "price": 59.9
+    },
+    {
+      "id": "2",
+      "name": "Calça vermelha",
+      "price": 90
+    },
+    {
+      "id": "3",
+      "name": "Boné aba reta",
+      "price": 29.9
+    },
+    {
+      "name": "teste",
+      "price": "12",
+      "id": "8fxJRRPKT-Y"
+    },
+    {
+      "name": "capa de chuva",
+      "price": "50.50",
+      "id": "hGel2Hb_1Lc"
+    },
+    {
+      "name": "teste 2",
+      "price": "123",
+      "id": "2f-LVwgQ5LI"
+    },
+    {
+      "name": "teste 2",
+      "price": "123",
+      "id": "mR-ydvgC3Qk"
+    },
+    {
+      "name": "teste 4",
+      "price": "123",
+      "id": "oq-22pnbHjo"
+    },
+    {
+      "name": "1",
+      "price": "1",
+      "id": "0nz0oiv34bI"
+    },
+    {
+      "name": "2",
+      "price": "3",
+      "id": "L2O6tDQbwiE"
+    },
+    {
+      "name": "3",
+      "price": "3",
+      "id": "BAP6eKMsebs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

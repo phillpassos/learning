@@ -47,7 +47,7 @@ const Game = ({
         ))}
       </div>
       <div className="letter-container">
-        <p>Tente adivinhas uma letra da palavra</p>
+        <p>Tente adivinhar uma letra da palavra</p>
         <form onSubmit={handleSubmit} className='flex-center'>
           <input 
             onChange={e => setLetter(e.target.value)}
